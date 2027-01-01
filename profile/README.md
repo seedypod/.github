@@ -2,7 +2,7 @@
 
 Local, cloud-free control for Gardyn hydroponic towers. A Gardyn already has a Raspberry Pi inside; seedypod replaces the cloud subscription with software that runs on it. No account, no telemetry, no internet required. A sibling of [sleepypod](https://github.com/sleepypod).
 
-> **Status:** the software stack is built and tested against a simulated tower. Nothing has run on a real Gardyn yet, so the pin map is unverified until hardware bring-up.
+> **Status:** validated on a Gardyn Home 3.0 and 4.0. The [hardware map](https://seedypod.github.io/developers/hardware/) has the per-pin status.
 
 ## Repositories
 
